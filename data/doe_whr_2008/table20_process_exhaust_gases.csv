@@ -1,0 +1,36 @@
+# Transcribed from: BCS, Incorporated, "Waste Heat Recovery: Technology and Opportunities in U.S. Industry",
+# prepared for the U.S. Department of Energy, Industrial Technologies Program, March 2008.
+# Table 20, "Unrecovered Waste Heat and Work Potential from Selected Process Exhaust Gases", report page 53 (PDF page 68).
+# Leaf rows only; values exactly as printed. Empty cell = "-" or blank in the report.
+# energy and heat columns in TBtu/yr (trillion Btu per year); temperatures as printed (both units).
+# See data/SOURCES.md for URL, retrieval date and terms.
+sector,source,energy_consumption_tbtu,t_exhaust_f,t_exhaust_c_as_printed,waste_heat_77f_ref_tbtu,waste_heat_300f_ref_tbtu,carnot_efficiency_pct,work_potential_tbtu
+Aluminum Primary,Hall Heroult Cells,134.6,1292,700,2.6,2.2,69,1.8
+Aluminum Secondary,no Recovery,9.3,2100,1150,6.1,4.2,79,4.8
+Aluminum Secondary,with Recovery,2.2,1000,538,0.8,0.4,63,0.5
+Iron/Steel Making,Coke Oven Gas,,1800,980,15.8,13.9,76,12.1
+Iron/Steel Making,Coke Oven Waste Gas,,392,200,11.2,10.0,37,4.1
+Iron/Steel Making,Blast Furnace Gas,,200,430,5.3,,19,1.0
+Iron/Steel Making,Blast Stove Exhaust no Recovery,36.2,482,250,10.6,1.9,43,4.6
+Iron/Steel Making,Blast Stove Exhaust with Recovery,34.1,266,130,3.2,,26,0.8
+Iron/Steel Making,Basic Oxygen Furnace,49.7,3100,1700,27.1,26.0,85,23.0
+Iron/Steel Making,Electric Arc Furnace no Recovery,57.7,2200,1200,5.8,5.4,80,4.6
+Iron/Steel Making,Electric Arc Furnace with Recovery,13.3,400,204,0.2,0.1,38,0.1
+Glass Melting,Regenerative,54.4,800,427,15.1,6.5,57,8.7
+Glass Melting,Recuperative,13.6,1800,982,7.6,5.4,76,5.8
+Glass Melting,OxyFuel,12.8,2600,1420,4.2,2.7,82,3.4
+Glass Melting,Electric Boost,34.9,800,427,8.6,3.7,57,4.9
+Glass Melting,Direct Melter,10.1,2400,1316,7.5,5.8,81,6.1
+Cement,Wet kiln,98.0,640,338,18.8,9.4,51,9.6
+Cement,Dry kiln,80.2,840,449,20.6,12.8,59,12.1
+Cement,Preheater (only),67.8,640,338,13.9,7.0,51,7.1
+Cement,Precalciner,143.4,640,338,29.7,15.1,51,15.2
+Metal Casting,Aluminum Reverb Furnace,19.0,2100,1150,12.5,8.5,79,9.9
+Metal Casting,Aluminum Stack Melter,1.1,250,121,0.2,,24,0.0
+Metal Casting,Iron Cupola no Recovery,46.7,1650,900,19.3,15.3,75,14.4
+Metal Casting,Iron Cupola with Recovery,7.8,400,204,0.8,0.2,38,0.3
+Boilers,Conventional Fuels no Recovery,812.5,500,260,173.8,36.5,44,76.6
+Boilers,Conventional Fuels with Recovery,2437.5,300,150,394.3,,30,116.5
+Boilers,Byproduct Fuels no Recovery,812.5,500,260,173.8,36.5,44,76.6
+Boilers,Byproduct Fuels with Recovery,2437.5,350,177,427.8,27.0,34,144.4
+Ethylene Furnace,Ethylene Furnace,374.0,300,149,60.5,,29,17.8

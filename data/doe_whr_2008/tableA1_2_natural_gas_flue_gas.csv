@@ -1,0 +1,8 @@
+# Same report, Appendix A, Table A1.2 "Assumed Exhaust Gas Compositions", natural gas column (volume %), page A-4 (PDF page 90).
+# Table caption: "Based on fuel composition shown in Table A1.1. Calculated assuming complete combustion and 10% excess air".
+# The table lists no O2 row. SO2 is 0.0 % for natural gas.
+species,volume_percent
+CO2,9.7
+H2O,18.7
+SO2,0.0
+N2,71.6

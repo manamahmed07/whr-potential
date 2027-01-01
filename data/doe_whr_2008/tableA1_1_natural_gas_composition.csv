@@ -1,0 +1,10 @@
+# Same report, Appendix A, Table A1.1 "Assumed Fuel Composition", natural gas column (% volume), page A-3 (PDF page 89).
+# The report gives EPA, 1984, "Industrial Waste Heat Recovery and the Potential for Emissions Reduction" as its source.
+species,formula,volume_percent
+Methane,CH4,93.27
+Ethane,C2H6,3.79
+Propane,C3H8,0.57
+Butane,C4H10,0.29
+Nitrogen,N2,1.19
+Water,H2O,0.00
+Carbon Dioxide,CO2,0.79

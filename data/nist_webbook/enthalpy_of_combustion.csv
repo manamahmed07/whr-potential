@@ -1,0 +1,9 @@
+# NIST Chemistry WebBook, NIST Standard Reference Database Number 69, "Gas phase thermochemistry data".
+# Standard enthalpy of combustion of the gas, Delta_c H(gas), first-listed value on each species page
+# (Pittam and Pilcher, 1972), and the molecular weight printed on the page.
+# Retrieved 2026-12-31 from https://webbook.nist.gov/cgi/cbook.cgi?ID=<id>&Units=SI&Mask=1
+species,formula,nist_id,molecular_weight_g_mol,delta_c_h_gas_kj_mol,uncertainty_kj_mol
+Methane,CH4,C74828,16.0425,-890.7,0.4
+Ethane,C2H6,C74840,30.0690,-1560.7,0.3
+Propane,C3H8,C74986,44.0956,-2219.2,0.46
+Butane,C4H10,C106978,58.1222,-2877.5,0.63

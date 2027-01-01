@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "whr-potential: screening of industrial waste-heat streams by recoverable heat and exergy"
+type: software
+authors:
+  - family-names: Ahmed
+    given-names: Manam
+version: 0.1.0
+date-released: 2026-12-31
+license: MIT
+keywords:
+  - waste heat recovery
+  - exergy
+  - organic Rankine cycle
+  - energy efficiency

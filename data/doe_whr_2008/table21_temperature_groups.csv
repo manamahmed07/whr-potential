@@ -1,0 +1,7 @@
+# Same report. Table 21, "Unrecovered Waste Heat in Different Temperature Groups", report page 55 (PDF page 70).
+# Values exactly as printed (TBtu/yr). Ranges as printed: Low <450 F [<230 C], Med 450-1200 F [230-650 C], High >1200 F [>650 C].
+group,t_range_f,waste_heat_77f_ref_tbtu,waste_heat_300f_ref_tbtu,work_potential_77f_ref_tbtu
+low,<450,903,37,287
+medium,450-1200,466,130,216
+high,>1200,108,89,86
+total,,1478,256,589

@@ -1,0 +1,10 @@
+# HYPOTHETICAL waste-heat inventory of a fictitious metals/minerals site.
+# All flows, temperatures and operating hours are invented for illustration;
+# they are not measurements from any real plant.
+name,fluid,mass_flow_kg_s,flow_nm3_h,t_in_c,t_min_c,hours_per_year,excess_air,composition,pressure_kpa,notes
+Heat-treatment furnace exhaust,flue_gas:methane,1.8,,720,180,6500,0.10,,,
+Reheat furnace exhaust (after recuperator),flue_gas:methane,6.5,,430,160,7500,0.15,,,
+Rotary kiln exhaust,mixture,,36000,340,170,7800,,N2=0.62;CO2=0.22;H2O=0.08;O2=0.08,,dust-laden gas
+Steam boiler flue gas,flue_gas:methane,4.2,,185,70,8000,0.15,,,
+Dryer exhaust air,air,5.0,,115,60,6000,,,,
+Compressor cooling water,water,9.0,,78,45,6000,,,300,

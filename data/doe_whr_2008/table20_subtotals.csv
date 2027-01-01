@@ -1,0 +1,12 @@
+# Same source and table as table20_process_exhaust_gases.csv: the sector subtotal rows and the "Total" row of
+# Table 20, values exactly as printed (TBtu/yr). The aluminum subtotal is printed on the row labelled
+# "Aluminum Primary" and covers the primary and the two secondary rows.
+sector,energy_consumption_tbtu,waste_heat_77f_ref_tbtu,waste_heat_300f_ref_tbtu,work_potential_tbtu
+Aluminum,146.1,9.47,6.73,7.11
+Iron/Steel Making,828.6,79.1,57.3,52.3
+Glass Melting,125.8,43.0,24.1,28.9
+Cement,389.5,83.1,44.3,44.1
+Metal Casting,74.6,32.8,24.0,24.6
+Boilers,6500.0,1169.7,100.0,414.2
+Ethylene Furnace,374.0,60.5,,17.8
+Total,8439,1478,257,589

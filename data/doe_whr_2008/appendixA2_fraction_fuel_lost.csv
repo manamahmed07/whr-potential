@@ -1,0 +1,21 @@
+# Same report, Appendix A.2: "% Fuel input lost as waste heat" at the 77 F and 300 F references and the Carnot
+# efficiency, for fired equipment whose exhaust losses the report calculated with the method of its Section A.1
+# (complete combustion, 10 % excess air, ideal-gas enthalpies, water vapour from steam tables).
+# Values exactly as printed (whole percent); empty = not printed as a percentage.
+#   glass rows:    Table A2.2, page A-7 (PDF page 93); exhaust temperatures from Table A2.1, page A-6 (PDF page 92).
+#   aluminum rows: Table A2.14, page A-17 (PDF page 103); temperatures from Table A2.13, page A-16 (PDF page 102).
+#   boiler rows:   Table A2.20, page A-22 (PDF page 108); temperatures from Table A2.18, page A-21 (PDF page 107).
+# Column "fuel_stated": "natural gas" where the report says the percentage refers to natural gas input (glass,
+# Table A2.2 note a); "not stated" for the aluminum furnaces and the boilers, where the tables do not say which
+# fuel composition was used in the calculation.
+# Column "oxidant": "air" as in report equation A6; "oxygen" for the oxy-fuel furnace (the report does not print
+# the oxy-fuel reaction or the excess oxygen it assumed).
+furnace,table,t_exhaust_f,fuel_stated,oxidant,pct_fuel_lost_77f_ref,pct_fuel_lost_300f_ref,carnot_efficiency_pct
+Glass regenerative / electric boost,A2.2,800,natural gas,air,29,12,57
+Glass recuperative melter,A2.2,1800,natural gas,air,56,40,76
+Glass direct melter,A2.2,2400,natural gas,air,74,57,81
+Glass oxy-fuel,A2.2,2600,natural gas,oxygen,36,23,82
+Secondary aluminum no heat recovery,A2.14,2100,not stated,air,66,45,79
+Secondary aluminum with recovery,A2.14,1000,not stated,air,34,16,
+Industrial boilers no heat recovery,A2.20,500,not stated,air,21,4,44
+Industrial boilers conventional fuels with recovery,A2.20,300,not stated,air,16,0,30

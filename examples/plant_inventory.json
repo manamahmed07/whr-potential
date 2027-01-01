@@ -1,0 +1,59 @@
+{
+  "_comment": "HYPOTHETICAL waste-heat inventory of a fictitious metals/minerals site; same streams as plant_inventory.csv. All values are invented for illustration, not measurements from any real plant.",
+  "streams": [
+    {
+      "name": "Heat-treatment furnace exhaust",
+      "fluid": "flue_gas:methane",
+      "excess_air": 0.10,
+      "mass_flow_kg_s": 1.8,
+      "t_in_c": 720,
+      "t_min_c": 180,
+      "hours_per_year": 6500
+    },
+    {
+      "name": "Reheat furnace exhaust (after recuperator)",
+      "fluid": "flue_gas:methane",
+      "excess_air": 0.15,
+      "mass_flow_kg_s": 6.5,
+      "t_in_c": 430,
+      "t_min_c": 160,
+      "hours_per_year": 7500
+    },
+    {
+      "name": "Rotary kiln exhaust",
+      "fluid": "mixture",
+      "composition": {"N2": 0.62, "CO2": 0.22, "H2O": 0.08, "O2": 0.08},
+      "flow_nm3_h": 36000,
+      "t_in_c": 340,
+      "t_min_c": 170,
+      "hours_per_year": 7800,
+      "notes": "dust-laden gas"
+    },
+    {
+      "name": "Steam boiler flue gas",
+      "fluid": "flue_gas:methane",
+      "excess_air": 0.15,
+      "mass_flow_kg_s": 4.2,
+      "t_in_c": 185,
+      "t_min_c": 70,
+      "hours_per_year": 8000
+    },
+    {
+      "name": "Dryer exhaust air",
+      "fluid": "air",
+      "mass_flow_kg_s": 5.0,
+      "t_in_c": 115,
+      "t_min_c": 60,
+      "hours_per_year": 6000
+    },
+    {
+      "name": "Compressor cooling water",
+      "fluid": "water",
+      "pressure_kpa": 300,
+      "mass_flow_kg_s": 9.0,
+      "t_in_c": 78,
+      "t_min_c": 45,
+      "hours_per_year": 6000
+    }
+  ]
+}
